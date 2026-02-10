@@ -31,3 +31,13 @@ To deploy this project to Firebase Hosting:
 - `firebase.json`: Configuration for Firebase Hosting.
 - `.firebaserc`: Project alias configuration.
 - `public/`: Directory containing static files to be served.
+
+## Continuous Deployment
+
+This repository includes a GitHub Action to automatically deploy to Firebase Hosting on push.
+
+To enable this:
+1. Obtain your Firebase Service Account key (JSON).
+2. Add it as a repository secret named `FIREBASE_SERVICE_ACCOUNT_LIBERTY_HUB3_66644846_10A64`.
+   - Go to Settings > Secrets and variables > Actions > New repository secret.
+3. Push to the `main` branch or any branch starting with `initialize-firebase-project-` to trigger deployment.
